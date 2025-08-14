@@ -1,0 +1,17 @@
+**/ZipBackup/
+/.vscode
+Assembly-CSharp-Editor.csproj
+Assembly-CSharp.csproj
+Assets/.DS_Store
+/Library
+/Temp
+/Logs
+Lattice.sln
+DeformEditor.csproj
+Deform.csproj
+Beans.Unity.Mathematics.csproj
+Beans.Unity.Editor.csproj
+Beans.Unity.Collections.csproj
+Assets/ThirdParty/ZipBackup.meta
+Unity-LatticeMeshDeformer.sln
+.DS_Store
